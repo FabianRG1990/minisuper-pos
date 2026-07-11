@@ -1,0 +1,20 @@
+{
+  "name": "MiniSuper POS",
+  "short_name": "MiniSuper",
+  "description": "Punto de venta para pulperías y minisúper de Costa Rica",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#0f766e",
+  "lang": "es-CR",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

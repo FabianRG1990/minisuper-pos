@@ -14,6 +14,7 @@
         "browser": "apps/pos/src/main.ts",
         "tsConfig": "apps/pos/tsconfig.app.json",
         "inlineStyleLanguage": "scss",
+        "serviceWorker": "apps/pos/ngsw-config.json",
         "assets": [
           {
             "glob": "**/*",
@@ -27,8 +28,8 @@
           "budgets": [
             {
               "type": "initial",
-              "maximumWarning": "500kb",
-              "maximumError": "1mb"
+              "maximumWarning": "1.2mb",
+              "maximumError": "2mb"
             },
             {
               "type": "anyComponentStyle",

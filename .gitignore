@@ -33,6 +33,14 @@ node_modules
 !.vscode/launch.json
 !.vscode/extensions.json
 
+# environment / secrets
+.env
+.env.local
+.env.*.local
+
+# prisma generated client (si se usa output custom)
+prisma/generated
+
 # misc
 /.sass-cache
 /connect.lock
